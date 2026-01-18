@@ -1,0 +1,24 @@
+District,Trend,Risk,Reason,Historical_Max,Pred_2023,Pred_2024,Pred_2025
+Amritsar,Increasing,Medium,Steady increase in waste.,258153.6,236642.07,239235.94,241829.82
+Barnala,Stable,Low,Stable or decreasing trend.,25915.0,18305.81,18328.69,18351.56
+Bathinda,Increasing,Medium,Steady increase in waste.,83191.6,85375.07,87815.73,90256.39
+Faridkot,Increasing,High,Rapidly increasing waste generation (>5% growth).,81871.5,60503.51,63786.89,67070.26
+Fatehgarh Sahib,Increasing,Medium,Steady increase in waste.,61320.0,54351.59,56583.59,58815.59
+Fazilka,Increasing,Medium,Steady increase in waste.,118468.05,70811.39,73779.56,76747.72
+Ferozepur,Increasing,High,Rapidly increasing waste generation (>5% growth).,920338.4,255776.75,273642.54,291508.33
+Gurdaspur,Decreasing,Low,Stable or decreasing trend.,73873.6,27430.72,26896.28,26361.84
+Hoshiarpur,Increasing,Medium,Steady increase in waste.,59969.5,39039.92,39961.13,40882.34
+Jalandhar,Increasing,Medium,Steady increase in waste.,215716.5,187127.98,188631.01,190134.03
+Kapurthala,Decreasing,Low,Stable or decreasing trend.,206400.0,31149.08,30023.23,28897.38
+Ludhiana,Decreasing,Low,Stable or decreasing trend.,499434.0,145564.13,127433.96,109303.8
+Mansa,Increasing,Medium,Steady increase in waste.,34660.98,30274.94,31113.9,31952.87
+Moga,Increasing,High,Rapidly increasing waste generation (>5% growth).,159008.6,96183.76,102208.74,108233.73
+Pathankot,Decreasing,Low,Stable or decreasing trend.,24455.0,20763.0,20467.36,20171.72
+Patiala,Increasing,Medium,Steady increase in waste.,128845.0,119990.17,121986.75,123983.33
+Punjab,Decreasing,Low,Stable or decreasing trend.,1670122.9,1018916.37,997662.38,976408.4
+Rupnagar,Decreasing,Low,Stable or decreasing trend.,116800.0,4428.53,2630.56,832.58
+SAS Nagar,Increasing,High,Rapidly increasing waste generation (>5% growth).,119282.0,110735.49,116454.78,122174.07
+SBS Nagar,Increasing,High,Rapidly increasing waste generation (>5% growth).,93897.0,21138.32,21832.92,22527.52
+Sangrur,Increasing,Medium,Steady increase in waste.,70810.0,57132.27,57384.39,57636.52
+Sri Muktsar Sahib,Increasing,Medium,Steady increase in waste.,32455.5,31457.99,31932.13,32406.26
+Tarn Taran,Increasing,High,Rapidly increasing waste generation (>5% growth).,936590.0,385902.47,409076.57,432250.67
